@@ -23,8 +23,6 @@ public sealed record ModEntry(string Id, string Name = "", string Website = "");
 public sealed record PlayerEntry(string Name, string Id);
 public static partial class AsaRules
 {
-    public const string PreviousMods = "929420,931874,939604,930494,935408,928793,940022,928621,927131,949521,1001067,927091,933975";
-    // Preserve the exact ordered ID list, not earlier unverified name mappings.
     public static List<string> ParseIds(string text)
     {
         var tokens = Regex.Split(text.Trim(), @"[\s,;]+").Where(t => t.Length > 0);

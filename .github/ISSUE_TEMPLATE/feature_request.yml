@@ -1,0 +1,38 @@
+name: Feature request
+description: Suggest an improvement or a new feature for ASARCON.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: What problem should this feature solve?
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed behavior
+      description: Describe how you would like ASARCON to work.
+    validations:
+      required: true
+  - type: dropdown
+    id: scope
+    attributes:
+      label: Area
+      options:
+        - RCON console
+        - Players or chat
+        - Administration or lifecycle
+        - Mods
+        - Monitoring
+        - Settings and UI
+        - Documentation or build
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives or additional information
+      description: Do not submit personal or server-sensitive information.

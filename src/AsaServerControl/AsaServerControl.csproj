@@ -11,7 +11,11 @@
     <Description>ASA RCON and Server Control</Description>
     <ApplicationIcon>Assets\ASARCON.ico</ApplicationIcon>
     <RootNamespace>AsaServerControl</RootNamespace>
-    <Version>0.1.4</Version>
+    <Version>0.1.5</Version>
+    <Authors>SXS14</Authors>
+    <Copyright>Copyright (c) 2026 SXS14</Copyright>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <RepositoryUrl>https://github.com/SXS14/ASARCON</RepositoryUrl>
   </PropertyGroup>
   <ItemGroup>
     <Resource Include="Assets/ASARCON.png" />

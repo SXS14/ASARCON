@@ -1,0 +1,64 @@
+name: Bug report
+description: Report a reproducible problem with ASARCON.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please do not include passwords, API keys, player data, private addresses, profile.json, server INI files or personal paths. Report security vulnerabilities privately using the Security tab.
+  - type: input
+    id: version
+    attributes:
+      label: ASARCON version
+      placeholder: e.g. 0.1.5
+    validations:
+      required: true
+  - type: dropdown
+    id: target
+    attributes:
+      label: Server connection type
+      options:
+        - Local (loopback)
+        - Remote (trusted LAN or VPN)
+        - Not connected / not applicable
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Windows version / ASA server version
+      placeholder: Windows 11 x64 / ASA server version, if known
+    validations:
+      required: false
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      description: Describe the smallest reproducible sequence using a test server if needed.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Sanitized logs or screenshots (optional)
+      description: Remove credentials, private addresses, player identifiers and personal paths first.
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Submission checklist
+      options:
+        - label: I checked for existing issues and removed personal/sensitive information.
+          required: true

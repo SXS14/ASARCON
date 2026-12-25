@@ -1,0 +1,20 @@
+ASARCON - ASA RCON & Server Control
+Independent community project for ARK: Survival Ascended (not affiliated with Studio Wildcard).
+
+Windows 11 x64: extract all files into a folder and run ASARCON.exe.
+The self-contained release includes the .NET runtime; no SDK is needed.
+The application is unsigned. Do not disable operating-system security features.
+Verify the release archive against its published SHA256SUMS.txt before use.
+
+Configure Settings with a server IP/hostname, TCP RCON port and existing admin password.
+Default: 127.0.0.1:27020. Enable RCON on the ASA server first.
+RCON is unencrypted. Use trusted LAN/VPN only; never expose the port on the Internet.
+A server EXE path is not required for RCON, including Save World & Exit.
+Process monitoring, start/restart and file operations require a local loopback target.
+Back up the world before shutdown, restart, destructive admin actions or mod changes.
+
+Full documentation, source, release notes and issue tracker:
+https://github.com/SXS14/ASARCON
+
+MIT license: see LICENSE.txt.
+Build metadata: BUILD-INFO.json. This is not a digital signature.

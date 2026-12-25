@@ -760,8 +760,6 @@ public partial class MainWindow : Window
     }
     private async void ModAddClicked(object sender, RoutedEventArgs e) => await ActSync(() =>
     { AddIds(ModIdInput.Text); ModIdInput.Clear(); }, "Adding mods...");
-    private async void ModPreviousClicked(object sender, RoutedEventArgs e) => await ActSync(() =>
-    { AddIds(AsaRules.PreviousMods); }, "Importing your previous mod IDs...");
     private async void ModImportClicked(object sender, RoutedEventArgs e) => await ActSync(() =>
     {
         AddIds(string.Join(",", AsaRules.ImportModIds(ArgsInput.Text)));

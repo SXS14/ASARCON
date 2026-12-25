@@ -29,8 +29,8 @@ Throws<ArgumentException>(() => RconTarget.NormalizeHost("192.168.1.20:27020"), 
 Throws<ArgumentException>(() => RconTarget.NormalizeHost("0.0.0.0"), "Reject unspecified remote address");
 Throws<ArgumentException>(() => RconTarget.NormalizeHost("192.168.1.999"), "Reject malformed IPv4");
 
-Check(AsaRules.ParseIds("929420, 931874;929420\n933975")
-    .SequenceEqual(new[] { "929420", "931874", "933975" }), "Ordered mod IDs and de-duplication");
+Check(AsaRules.ParseIds("101, 202;101\n303")
+    .SequenceEqual(new[] { "101", "202", "303" }), "Ordered mod IDs and de-duplication");
 Throws<ArgumentException>(() => AsaRules.ParseIds("12,foo"), "Reject invalid project IDs");
 Throws<ArgumentException>(() => AsaRules.ParseIds("0"), "Reject zero project ID");
 Check(AsaRules.BuildLaunchArguments("TheIsland_WP?listen -mods=11,22 -log -passivemods=11", true, ["99", "88"])
@@ -60,13 +60,13 @@ string testProfilePath = Path.Combine(testFolder, "nested", "profile.json");
 try
 {
     var settings = new Profile { Host = "192.168.1.20", Port = 27021, ExePath = "", SaveDelaySeconds = 25,
-        Arguments = "TheIsland_WP?listen -log", Mods = [new ModEntry("929420")],
+        Arguments = "TheIsland_WP?listen -log", Mods = [new ModEntry("101")],
         RememberPassword = true };
     ProfileStore.SaveTo(testProfilePath, settings);
     Check(File.Exists(testProfilePath), "Create profile and missing parent folders");
     var restored = ProfileStore.LoadFrom(testProfilePath);
     Check(restored.Host == "192.168.1.20" && restored.Port == 27021 && restored.ExePath == "" && restored.SaveDelaySeconds == 25 &&
-        restored.Mods.Single().Id == "929420", "Remote profile host and port round trip does not require server EXE");
+        restored.Mods.Single().Id == "101", "Remote profile host and port round trip does not require server EXE");
     string legacyPath = Path.Combine(testFolder, "legacy.json");
     File.WriteAllText(legacyPath, "{\"Port\":27020}");
     Check(ProfileStore.LoadFrom(legacyPath).Host == RconTarget.DefaultHost, "Legacy profile defaults to local host");
