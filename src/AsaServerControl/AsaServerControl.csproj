@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>ASARCON</AssemblyName>
+    <Product>ASARCON</Product>
+    <Description>ASA RCON and Server Control</Description>
+    <ApplicationIcon>Assets\ASARCON.ico</ApplicationIcon>
+    <RootNamespace>AsaServerControl</RootNamespace>
+    <Version>0.1.4</Version>
+  </PropertyGroup>
+  <ItemGroup>
+    <Resource Include="Assets/ASARCON.png" />
+    <Resource Include="Assets/ASARCON.ico" />
+  </ItemGroup>
+</Project>
